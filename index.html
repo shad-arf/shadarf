@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shad Arf | Backend Developer | Dwrandaz Experience</title>
+  <title>Shad Arf | Freelance Backend Developer</title>
   <meta
     name="description"
     content="Shad Arf is a backend developer in Erbil, Iraq, with System Administrator & IT Specialist experience at Dwrandaz, building REST APIs, multi-tenant platforms, Vue and Nuxt applications, and VPS-backed web systems."
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Shad Arf" />
-  <meta property="og:title" content="Shad Arf | Backend Developer | Dwrandaz Experience" />
+  <meta property="og:title" content="Shad Arf | Freelance Backend Developer" />
   <meta
     property="og:description"
     content="Portfolio of Shad Arf, a backend developer with System Administrator & IT Specialist experience at Dwrandaz, specializing in APIs, backend development, Vue and Nuxt integrations, and DevOps-ready deployments."
@@ -29,7 +29,7 @@
   <meta property="og:image:height" content="2002" />
   <meta property="og:image:alt" content="Portrait of Shad Arf, Backend developer" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Shad Arf | Backend Developer | Dwrandaz Experience" />
+  <meta name="twitter:title" content="Shad Arf | Freelance Backend Developer" />
   <meta
     name="twitter:description"
     content="Backend developer with System Administrator & IT Specialist experience at Dwrandaz, plus APIs, multi-tenant systems, Vue and Nuxt integrations, and production deployment experience."
@@ -1059,6 +1059,107 @@
         -webkit-text-fill-color: currentColor;
       }
     }
+    /* 2026 portfolio refresh */
+    :root {
+      --primary: #3157d5;
+      --secondary: #5d7cf1;
+      --accent: #16c79a;
+      --bg-primary: #ffffff;
+      --bg-secondary: #f4f7fb;
+      --bg-tertiary: #e9eef7;
+      --text-primary: #101828;
+      --text-secondary: #526071;
+      --border-color: rgba(16, 24, 40, .1);
+      --shadow-md: 0 12px 30px rgba(16, 24, 40, .08);
+      --shadow-lg: 0 22px 60px rgba(16, 24, 40, .12);
+      --shadow-xl: 0 30px 80px rgba(16, 24, 40, .16);
+    }
+    [data-theme="dark"] {
+      --primary: #86a2ff;
+      --secondary: #6f8df5;
+      --accent: #47dbb5;
+      --bg-primary: #111a29;
+      --bg-secondary: #09111f;
+      --bg-tertiary: #182337;
+      --text-primary: #f7f9fc;
+      --text-secondary: #aab7ca;
+      --border-color: rgba(255, 255, 255, .1);
+    }
+    html { scroll-behavior: smooth; }
+    body { letter-spacing: -.01em; }
+    .container { max-width: 1180px; }
+    .navbar {
+      margin: 14px auto 0;
+      padding: .55rem .65rem;
+      width: min(1180px, calc(100% - 28px));
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      background: color-mix(in srgb, var(--bg-primary) 88%, transparent) !important;
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      box-shadow: 0 8px 30px rgba(4, 12, 28, .1);
+    }
+    .navbar .container { max-width: none; }
+    .navbar-brand { font-size: 1.05rem; letter-spacing: .09em; }
+    .navbar-brand::after { content: "."; color: var(--accent); }
+    .nav-link { margin: 0 .12rem; padding: .65rem .8rem !important; border-radius: 10px; font-size: .93rem; }
+    .nav-link .icon { display: none; }
+    .nav-link[aria-current="location"] { background: var(--bg-tertiary); }
+    .hero {
+      min-height: 760px;
+      padding: 150px 0 90px;
+      background:
+        radial-gradient(circle at 82% 24%, color-mix(in srgb, var(--primary) 19%, transparent), transparent 32%),
+        radial-gradient(circle at 10% 80%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 28%),
+        var(--bg-secondary);
+    }
+    .hero::before { opacity: .25; }
+    .hero h1 { max-width: 650px; margin: 0 0 1rem; color: var(--text-primary); font-size: clamp(3.5rem, 7vw, 6.8rem); line-height: .9; letter-spacing: -.075em; }
+    .hero-role { max-width: 660px; margin: 0 0 1rem; color: var(--primary); font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.2; letter-spacing: -.035em; }
+    .hero p { max-width: 620px; color: var(--text-secondary); font-size: 1.12rem; }
+    .hero .btn { border-radius: 12px; font-size: .96rem; font-weight: 700; }
+    .hero-img-wrap { position: relative; width: min(430px, 90%); margin: auto; padding: 10px; border: 1px solid var(--border-color); border-radius: 30px; background: color-mix(in srgb, var(--bg-primary) 80%, transparent); box-shadow: var(--shadow-xl); transform: rotate(1.5deg); }
+    .hero-img-wrap::before { content: ""; position: absolute; inset: -20px; z-index: -1; border-radius: 40px; background: linear-gradient(145deg, color-mix(in srgb, var(--primary) 26%, transparent), color-mix(in srgb, var(--accent) 18%, transparent)); filter: blur(26px); }
+    .hero-img { width: 100%; height: 510px; border-radius: 22px !important; object-fit: cover; object-position: center 26%; filter: saturate(.86) contrast(1.03); }
+    .hero-proof { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color); }
+    .hero-proof div { min-width: 110px; }
+    .hero-proof strong { display: block; color: var(--text-primary); font-size: 1.3rem; }
+    .hero-proof span { color: var(--text-secondary); font-size: .82rem; }
+    section { padding: 92px 0; }
+    .section-title { max-width: 720px; margin: 0 auto 3.3rem; text-align: center; }
+    .section-title h2, .about-content > h2 { color: var(--text-primary); font-size: clamp(2rem, 4vw, 3.25rem); letter-spacing: -.045em; }
+    .section-title h2::before, .section-title h2::after { display: none; }
+    .section-title p { color: var(--text-secondary); font-size: 1.05rem; }
+    .about-content, .contact-info-card, .skill-card, .timeline-item { border-color: var(--border-color); border-radius: 18px; background: var(--bg-primary); box-shadow: none; }
+    .project-card { overflow: hidden; margin-bottom: 28px; padding: 26px; border: 1px solid var(--border-color); border-radius: 24px; background: var(--bg-primary); box-shadow: none; }
+    .project-card::before { display: none; }
+    .project-card:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--primary) 55%, var(--border-color)); box-shadow: var(--shadow-lg); }
+    .project-card img { aspect-ratio: 16 / 10; border-radius: 16px; object-fit: cover; }
+    .project-info h3 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.035em; }
+    .badge { padding: .52rem .68rem; border-radius: 999px; font-weight: 650; }
+    .nexa-visual { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; min-height: 350px; padding: 28px; border-radius: 18px; background: linear-gradient(145deg, #0b1425, #152844); color: #fff; align-content: center; }
+    .nexa-module { padding: 18px; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; background: rgba(255,255,255,.055); }
+    .nexa-module small { display: block; margin-top: 5px; color: #a9b8cd; }
+    .nexa-module:first-child { grid-column: 1 / -1; background: linear-gradient(120deg, rgba(71,219,181,.16), rgba(134,162,255,.12)); }
+    .timeline::before { background: var(--border-color); }
+    .skill-card:hover, .contact-info-card:hover { transform: translateY(-4px); border-color: var(--secondary); box-shadow: var(--shadow-md); }
+    footer { border-top: 1px solid var(--border-color); background: var(--bg-secondary); }
+    @media (max-width: 991px) {
+      .navbar { margin-top: 8px; border-radius: 14px; }
+      .navbar-collapse { padding: .8rem 0; }
+      .navbar-nav { align-items: stretch !important; }
+      .hero { min-height: auto; padding-top: 130px; }
+      .hero-img-wrap { margin-top: 20px; transform: none; }
+    }
+    @media (max-width: 575px) {
+      .hero { padding: 120px 0 64px; }
+      .hero h1 { font-size: 3.4rem; }
+      .hero-img { height: 390px; }
+      .hero-proof { justify-content: center; }
+      section { padding: 68px 0; }
+      .project-card { padding: 16px; }
+      .nexa-visual { min-height: 290px; padding: 16px; }
+    }
   </style>
 </head>
 <body>
@@ -1270,11 +1371,9 @@
         <ul class="navbar-nav text-center align-items-center">
           <li class="nav-item mx-2"><a class="nav-link" href="#home" aria-current="location"><svg class="icon me-1" aria-hidden="true"><use href="#icon-home"></use></svg>Home</a></li>
           <li class="nav-item mx-2"><a class="nav-link" href="#about"><svg class="icon me-1" aria-hidden="true"><use href="#icon-user"></use></svg>About</a></li>
-          <li class="nav-item mx-2"><a class="nav-link" href="#education"><svg class="icon me-1" aria-hidden="true"><use href="#icon-graduation"></use></svg>Education</a></li>
           <li class="nav-item mx-2"><a class="nav-link" href="#experience"><svg class="icon me-1" aria-hidden="true"><use href="#icon-briefcase"></use></svg>Experience</a></li>
           <li class="nav-item mx-2"><a class="nav-link" href="#work"><svg class="icon me-1" aria-hidden="true"><use href="#icon-code"></use></svg>Projects</a></li>
           <li class="nav-item mx-2"><a class="nav-link" href="#skills"><svg class="icon me-1" aria-hidden="true"><use href="#icon-tools"></use></svg>Skills</a></li>
-          <li class="nav-item mx-2"><a class="nav-link" href="#courses"><svg class="icon me-1" aria-hidden="true"><use href="#icon-certificate"></use></svg>Courses</a></li>
           <li class="nav-item mx-2"><a class="nav-link" href="#contact"><svg class="icon me-1" aria-hidden="true"><use href="#icon-envelope"></use></svg>Contact</a></li>
           <li class="nav-item mx-2">
             <button class="btn btn-outline-secondary btn-sm theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
@@ -1292,9 +1391,9 @@
       <div class="row align-items-center g-5">
         <div class="col-12 col-lg-6 text-center text-lg-start reveal">
             <h1>Shad Arf</h1>
-            <h2 class="fw-bold mb-3 typed-text" style="color: var(--accent); min-height: 40px; display: block;">Backend Developer in Erbil, Iraq</h2>
+            <h2 class="hero-role">Backend developer building secure APIs and reliable business systems.</h2>
           <p class="lead mb-4">
-             REST APIs, Laravel, Vue.js, Nuxt, MySQL, VPS deployment, and production-ready web systems.
+             I turn operational requirements into maintainable Laravel and Node.js services, relational data models, and production deployments.
           </p>
           <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
             <a
@@ -1308,8 +1407,14 @@
               <svg class="icon me-2" aria-hidden="true"><use href="#icon-briefcase"></use></svg>View Projects
             </a>
           </div>
+          <div class="hero-proof" aria-label="Selected experience highlights">
+            <div><strong>10+</strong><span>Projects delivered</span></div>
+            <div><strong>1,500+</strong><span>Users supported</span></div>
+            <div><strong>API → VPS</strong><span>End-to-end delivery</span></div>
+          </div>
         </div>
         <div class="col-12 col-lg-6 text-center reveal">
+          <div class="hero-img-wrap">
           <img
             src="shadarf.jpg"
             alt="Portrait of Shad Arf, Backend developer"
@@ -1319,6 +1424,7 @@
             fetchpriority="high"
             decoding="async"
           />
+          </div>
         </div>
       </div>
     </div>
@@ -1330,7 +1436,7 @@
       <div class="about-content reveal">
         <h2 id="about-heading"><svg class="icon me-3" style="color: var(--secondary);" aria-hidden="true"><use href="#icon-user"></use></svg>About Me</h2>
         <p>
-          I’m <strong>Shad Arf</strong>, a backend web developer from Erbil - Erbil specializing in Laravel, API architecture, and production support. With a Bachelor’s degree in
+          I’m <strong>Shad Arf</strong>, a backend web developer from Erbil specializing in Laravel, API architecture, and production support. With a Bachelor’s degree in
           Computer Science from Soran University (2021–2025), where I graduated with second rank in the university, I’ve built a strong foundation in PHP, database design,
           and server optimization. During my internship at Inforr LTD, I deepened my knowledge in DevOps, Laravel, and Vue.js while shipping custom APIs and deployment-focused work.
         </p>
@@ -1442,7 +1548,16 @@
       </div>
       <div class="timeline reveal">
         <div class="timeline-item">
-          <div class="timeline-date">Since July 1, 2026</div>
+          <div class="timeline-date">August 2026 – Present</div>
+          <h3>Freelance Backend Developer</h3>
+          <h4>Self-employed</h4>
+          <ul>
+            <li>I build REST APIs with Laravel, integrate Vue.js and Nuxt frontends, and deploy applications on VPS servers.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Until August 2026</div>
           <h3>System Administrator & IT Specialist</h3>
           <h4>Dwrandaz</h4>
           <ul>
@@ -1455,8 +1570,8 @@
         </div>
 
         <div class="timeline-item">
-          <div class="timeline-date">Jul 2024 – Sep 2024</div>
-          <h3>Internship</h3>
+          <div class="timeline-date">Jul 2024 – Sep 2024 · 3 months</div>
+          <h3>Backend Developer Intern</h3>
           <h4>Inforr LTD</h4>
           <ul>
             <li>✅ Studied Backend Development, DevOps, Laravel and Vue.js</li>
@@ -1506,7 +1621,46 @@
           <svg class="icon me-3" style="color: var(--secondary);" aria-hidden="true"><use href="#icon-laptop"></use></svg>
           Featured Projects
         </h2>
-        <p>A selection of my key development projects with roles, stack, and outcome details.</p>
+        <p>Selected systems that show how I approach architecture, security, data integrity, and production delivery.</p>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <div class="nexa-visual" role="img" aria-label="Nexa Retail architecture showing storefront, admin dashboard, point of sale, and backend services">
+              <div class="nexa-module"><strong>Nexa Retail Platform</strong><small>One access layer · consistent permissions · shared commerce data</small></div>
+              <div class="nexa-module"><strong>Storefront</strong><small>React customer experience</small></div>
+              <div class="nexa-module"><strong>Admin + POS</strong><small>Operations and cashier tools</small></div>
+              <div class="nexa-module"><strong>Access API</strong><small>JWT · RBAC · session rotation</small></div>
+              <div class="nexa-module"><strong>Commerce API</strong><small>PostgreSQL · atomic workflows</small></div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="project-info">
+              <span class="eyebrow">Featured backend case study</span>
+              <h3>Nexa Retail</h3>
+              <div class="d-flex gap-2 mb-3 flex-wrap">
+                <span class="badge bg-success">Node.js</span>
+                <span class="badge bg-primary">PostgreSQL</span>
+                <span class="badge bg-dark">Docker</span>
+                <span class="badge bg-secondary">REST API</span>
+                <span class="badge bg-info">React</span>
+                <span class="badge bg-warning">Flutter</span>
+              </div>
+              <p class="description">A multi-application retail suite with separate identity, authorization, and commerce responsibilities serving a customer storefront, operations dashboard, and cashier POS.</p>
+              <ul>
+                <li>Short-lived JWT access tokens and rotating refresh tokens</li>
+                <li>Role, branch, and module-level authorization policies</li>
+                <li>Transactional inventory, purchasing, refunds, and audit history</li>
+                <li>Containerized PostgreSQL deployment with seeded demo data</li>
+              </ul>
+              <div class="d-flex gap-3 mt-3 flex-wrap">
+                <a href="https://nexa.shadarf.dev" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open Storefront</a>
+                <a href="https://nexa.shadarf.dev/admin/" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">View Dashboard</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- Project 1: pertwk -->
